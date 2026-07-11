@@ -24,28 +24,34 @@ const projects = [{
 
 const timeline = [
   {
-    period: '2025 — 2028',
-    role: 'Computer Science Engineering Degree',
-    org: 'ENICarthage — National Engineering School of Carthage',
-    desc: 'Pursuing a computer science engineering degree with a focus on software engineering, algorithms, AI, and system architecture. Building real-world ML engineering skills alongside academic fundamentals.',
-    tags: ['Computer Science','AI','Software Engineering','Algorithms']
+    period:'Jul 2026 — Sep 2026',
+    role:'AI Engineering Intern',
+    org:'FIBATEC — France (Remote)',
+    desc:'Architected and developed an end-to-end RAG-powered AI Fitness Coaching Platform, owning the complete knowledge retrieval pipeline from document ingestion to response generation.',
+    tags:['RAG','LangChain','Python','LLMs']
   },
   {
-    period: '2023 — 2025',
-    role: 'Preparatory Cycle for Engineering Studies',
-    org: 'IPEIM — Preparatory Institute for Engineering Studies, Monastir',
-    desc: 'Completed a rigorous two-year preparatory program specializing in Math-Physics, laying a strong analytical and scientific foundation for engineering school admission.',
-    tags: ['Mathematics','Physics','Algorithms','Sciences']
+    period:'2025 — 2028',
+    role:'Computer Science Engineering Degree',
+    org:'ENICarthage — National Engineering School of Carthage',
+    desc:'Pursuing a computer science engineering degree with a focus on software engineering, algorithms, AI, and system architecture. Building real-world ML engineering skills alongside academic fundamentals.',
+    tags:['Computer Science','AI','Software Engineering','Algorithms']
   },
   {
-    period: 'Feb 2026',
-    role: 'Data Analysis with Python',
-    org: 'IBM',
-    desc: 'Completed a professional certification focused on data analysis using Python, covering data cleaning, visualization, and statistical analysis with libraries such as Pandas, NumPy, and Matplotlib. Applied techniques to extract insights from real-world datasets and support data-driven decision-making.',
-    tags: ['Python','Pandas','NumPy','Matplotlib','Data Analysis','EDA']
+    period:'2023 — 2025',
+    role:'Preparatory Cycle for Engineering Studies',
+    org:'IPEIM — Preparatory Institute for Engineering Studies, Monastir',
+    desc:'Completed a rigorous two-year preparatory program specializing in Math-Physics, laying a strong analytical and scientific foundation for engineering school admission.',
+    tags:['Mathematics','Physics','Algorithms','Sciences']
+  },
+  {
+    period:'February 2026',
+    role:'Data Analysis with Python — Certificate',
+    org:'IBM — Coursera',
+    desc:'Completed IBM professional certification covering data analysis fundamentals with Python, including data wrangling, exploratory data analysis, visualization, and statistical methods.',
+    tags:['Python','Pandas','NumPy','Data Analysis','Visualization']
   }
 ];
-
 /* ─── RENDER SKILLS ─── */
 Object.entries(skills).forEach(([id, items]) => {
   const el = document.getElementById(id);
